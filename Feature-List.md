@@ -11,7 +11,7 @@
 * Logged in users will only be able to edit the caption of the post
 
 ## 4. Comments
-* Logged in users can add comments to a post, and delete comments that they uploaded themselves
+* Logged in users can add comments to a post, edit and delete comments that they uploaded themselves
 
 ## 5. Likes
 * Logged in users like a photo
