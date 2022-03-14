@@ -1,3 +1,3 @@
 Welcome to the instaclone wiki!
 
-This is a clone of Instagram, called Instaclone.
+This is meant be a pixel-perfect clone of Instagram, called Instaclone.
