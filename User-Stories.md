@@ -23,3 +23,29 @@ As a logged in user, I want to log out via an easy to find log out button on the
 * While on any page of the site:
      * I can log out of my account and be redirected to a home page.
 <br />
+
+# Posts
+### Create, edit, delete Post
+As a logged in user I will be able to create a post on the main page.
+* I will then be able to delete my own post, and edit the caption of my post.
+* I will be able to see others posts, but cannot edit or delete theirs.
+
+<br />
+
+# Comments
+### Create, delete comments
+As a logged in user I will be able to add comments on my own, and others posts
+* I will only be able to delete my own comments, no one else's
+
+<br />
+
+# Likes
+### Like posts
+As a logged in user I will be able to like others posts as well as my own
+
+<br />
+
+# Follows
+* Logged in have the ability follow other registered users, and see their followers posts on their main page
+* Logged in users will also have the ability to unfollow previously followed users
+
