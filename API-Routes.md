@@ -16,8 +16,10 @@ This web app uses the following API routes to dynamically update the page to cre
     * `GET /api/:post_id/comments`
 * A logged in user may create a comment and see it populate directly on the post without causing a refresh/redirect.
   * `POST /api/:post_id/comments/new_comment`
-* A logged in user may delete their comments and see it be removed directly on the cheatsheet page without causing a refresh/redirect.
+* A logged in user may delete their comments and see it be removed directly on the page without causing a refresh/redirect.
   * `DELETE /api/:post_id/comments/:comment_id`
+* A logged in user may edit their comment and see it changed directly on the page without refresh.
+  * `PUT /api/:post_id/comments/:commentId`
 
 ## Follows 
 * A user can follow another user to see their posts
