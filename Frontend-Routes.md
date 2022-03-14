@@ -23,7 +23,7 @@ This is the landing page, which displays posts from each follower. Every page wi
 
 ## `/:userId`
 This is the individual user page where they can see all of their own posts.
-    * `GET api/:userId/posts`
+   * `GET api/:userId/posts`
 
 
 
