@@ -23,11 +23,11 @@ This web app uses the following API routes to dynamically update the page to cre
 * A user can follow another user to see their posts
     * `POST /api/follow/:user_id`
 * A user can unfollow another user
-  * `POST /api/unfollow/:user_id`
+  * `DELETE /api/unfollow/:user_id`
 
 ## Likes
 * A user can like a post
-    * 'POST /api/likes/:post_id'
-
-
+    * `POST /api/likes/:post_id`
+* A user can unlike a post 
+   * `DELETE /api/likes/:post_id'
 
