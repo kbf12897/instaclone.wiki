@@ -1,8 +1,8 @@
 ## 1. New account creation, login, log out, and guest/demo login.
 * Users can sign up, log in, and log out.
 * Users can use a demo login to try the site.
-* Users can't use certain features without logging in.
-* Logged in users have access to CRUD features for projects and comments
+* Users can't access site without logging in.
+* Logged in users have access all features
 
 ## 2. Hosting on Heroku
 
