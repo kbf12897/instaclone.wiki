@@ -29,5 +29,5 @@ This web app uses the following API routes to dynamically update the page to cre
 * A user can like a post
     * `POST /api/likes/:post_id`
 * A user can unlike a post 
-   * `DELETE /api/likes/:post_id'
+   * `DELETE /api/likes/:post_id`
 
