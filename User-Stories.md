@@ -26,8 +26,9 @@ As a logged in user, I want to log out via an easy to find log out button on the
 
 # Posts
 ### Create, edit, delete Post
-As a logged in user I will be able to create a post on the main page.
+As a logged in user I will be able to create a post on the main page with an optional caption.
 * I will then be able to delete my own post, and edit the caption of my post.
+* I will not be able to edit the image of the post only the caption.
 * I will be able to see others posts, but cannot edit or delete theirs.
 
 <br />
